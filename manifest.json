@@ -1,0 +1,17 @@
+{
+  "name": "Affiliate Autopilot AI V2",
+  "short_name": "Affiliate AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Hybrid AI affiliate content studio",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
